@@ -33,3 +33,38 @@ skills = {
     'legacy': ['Excel', 'Fortran'],
     'specialties': ['Signal Processing', 'Statistical Analysis', 'Algorithm Design', 'Mathematical Optimization']
 }
+```
+
+### Background
+🔬 **Postdoctoral Research** - ML and signal processing with peer-reviewed publications
+
+🎓 **PhD in Computer Science** - Dictionary Learning for fMRI data analysis
+
+🎓 **MSc in Physics** - Nanotechnology specialization
+
+
+-----
+
+### 🎯 Featured Algorithm: Fast Weighted L1-Norm Optimization
+`> Of all the algorithms I have implemented, this one is my favorite ദ്ദി(˃ ᵕ ˂ )`
+
+During my PhD research, I developed an efficient algorithm for weighted L1-norm optimization that became a critical component of a larger computational framework. While it was a small piece of the overall project, I'm particularly proud of how elegant and efficient the solution turned out to be.
+
+#### The Challenge
+
+Standard approaches to weighted L1-norm problems typically rely on full sorting operations, which become computationally expensive for large-scale optimization problems where this calculation needs to be performed repeatedly.
+
+#### The Insight
+
+The breakthrough came from combining ideas from theoretical work on weighted L1-norm with the partitioning strategy from quicksort. I realized that for certain threshold values, you don't actually need fully sorted elements - you only need to partition them around a pivot value. This observation eliminated unnecessary sorting work while still achieving the correct result.
+
+#### The Implementation
+
+- **Language**: C++ for maximum performance
+- **Key technique**: QuickSelect-inspired partitioning instead of full sorting
+- **Memory optimization**: In-place operations using pointers, critical for the memory-constrained larger system
+- **Result**: Dramatic reduction in computational time compared to traditional sorting-based approaches
+
+#### Why It Matters
+
+This algorithm demonstrates how theoretical insights can translate into practical performance gains. By questioning whether full sorting was truly necessary and finding the minimal operation that would suffice, the solution became both more elegant and significantly faster - exactly what was needed in a computationally intensive optimization pipeline.
